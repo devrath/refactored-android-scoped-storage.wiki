@@ -2,5 +2,4 @@
 | ------------------------ |
 | [**` What is a File System `** ](https://github.com/devrath/refactored-android-scoped-storage/wiki/What-is-a-File-System) |
 | [**` Types of Storages in Android `** ](https://github.com/devrath/refactored-android-scoped-storage/wiki/Types-of-Storages-in-Android) |
-| [**` Problems associated with external storage
- `** ](https://github.com/devrath/refactored-android-scoped-storage/wiki/Problems-associated-with-external-storage) |
+| [**` Problems associated with external storage`** ](https://github.com/devrath/refactored-android-scoped-storage/wiki/Problems-associated-with-external-storage) |
